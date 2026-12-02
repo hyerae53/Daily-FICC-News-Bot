@@ -1,0 +1,17 @@
+# 시크릿과 캐시
+#   state/telegram.json 에 봇 토큰과 채팅 ID가 들어 있다.
+#   state/ 아래의 나머지 파일도 생성된 요약과 종가 캐시이므로 공유하지 않는다.
+state/
+
+# 로컬 권한 설정
+.claude/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 저장소에 올리지 않는 부수 파일
+#   MPC/: 한국은행 보도자료 PDF (제3자 저작물이고 소스가 아니다)
+#   dailyfic_weekly_finance_news_prompt.md: 주간 인스타 큐레이션용이라 이 스킬과 무관하다
+MPC/
+dailyfic_weekly_finance_news_prompt.md
