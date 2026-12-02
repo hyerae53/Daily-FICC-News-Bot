@@ -5,8 +5,6 @@
 
 매 영업일 19시, 아래 7개 섹션으로 구성된 메시지 한 통이 도착합니다.
 
-<img width="400" height="867" alt="telegram" src="https://github.com/user-attachments/assets/4c2921d9-f8fc-43dc-92d1-405e56992f14" />
-
 | 섹션 | 내용 |
 |:--|:--|
 | 🗞️ 표지 | 날짜, 그날 시장을 관통하는 헤드라인, 2~3줄 요약 |
@@ -16,6 +14,8 @@
 | 💱 환율 | 최근 3개 영업일 종가 추이, 변동 원인, 향후 주목할 요인 |
 | 📈 증시 | 코스피·코스닥 지수와 등락률, 투자자별 수급 기반 원인 분석 |
 | 🗓️ 마무리 | 다음 영업일 일정이나 주간 체크리스트 |
+
+<img width="280" height="609" alt="IMG_2955_compressed (1)" src="https://github.com/user-attachments/assets/3394128f-27ef-4204-91c8-990c9ac56926" />
 
 ---
 
