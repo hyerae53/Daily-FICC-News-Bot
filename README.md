@@ -5,8 +5,7 @@
 
 매 영업일 19시에 아래 7개 섹션으로 구성된 텔레그램 메시지 한 통이 도착합니다.
 
-![Uploading telegram.gif…]()
-
+<img width="400" height="867" alt="telegram" src="https://github.com/user-attachments/assets/4c2921d9-f8fc-43dc-92d1-405e56992f14" />
 
 | 섹션 | 내용 |
 |---|---|
